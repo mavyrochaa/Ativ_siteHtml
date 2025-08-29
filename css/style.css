@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between; /*só funciona com display flex e alinha na horizontal*/
+    font-size: 1.5rem;
+    background-color: rgb(1, 1, 48);
+    color: rgb(255, 255, 255);
+    padding: 30px;
+    align-items: center; /*alinha os elementos na vertical*/
+}
+
+.logo{
+    width: 3vw;
+}
+.logo2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+ul{
+    display: flex; /*deixa os itens de coluna pra linha*/
+    list-style: none; /*tira as bolinhas da lista*/
+    gap: 30px; /*espaço entre linhas*/
+    font-size: 1.5rem; /*tamanho da fonte*/
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.cadastro{
+    background-color: rgb(232, 58, 58);
+}
+
+section{
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    align-items: center;
+    background-color: rgb(3, 3, 74);
+}
+
+.texto{
+    padding: 30px;
+}
+
+.texto h1{
+    font-size: 5rem;
+    color: rgb(245, 94, 64);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.texto p{
+    font-size: 1.5rem;
+    color: aliceblue;
+}
+
+.imagem img{
+    width: 45vw;
+}
